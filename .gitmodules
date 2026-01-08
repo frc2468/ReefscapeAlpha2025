@@ -1,0 +1,9 @@
+[submodule "bordeaux-main"]
+	path = bordeaux-main
+	url = https://eisd-robotics.eanesisd.net/2689/bordeaux-nonholonomic.git
+[submodule "bordeaux-nonholonomic"]
+	path = bordeaux-nonholonomic
+	url = https://eisd-robotics.eanesisd.net/2689/bordeaux-nonholonomic.git
+[submodule "Dashboard"]
+	path = Dashboard
+	url = https://eisd-robotics.eanesisd.net/2689/reefscape-dashboard.git
